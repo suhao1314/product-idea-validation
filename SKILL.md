@@ -34,7 +34,7 @@ description: 判断产品、服务或新功能是否有真实需求、用户价�
 - 本 Skill 只判断值不值得做，并设计最小验证。当不当生意、报什么价、承诺什么，把一页结论交给创业指导，不要在这里写定价话术。
 - 结论是做网站，走[网站搭建与改版](https://github.com/suhao1314/web-product-delivery)；结论是做微信小程序，走[微信小程序](https://github.com/suhao1314/wechat-miniprogram-skills)。不要用另一条流程代替。
 - 验证过程中要写对外说明、招募文案，走[文案撰写](https://github.com/suhao1314/chinese-copywriting)；要发到某个平台，走[账号运营](https://github.com/suhao1314/platform-account-operations)。文案不能把「需求未验证」写成已经有人买。
-- 外部材料要补进本 Skill，先走[材料蒸馏](https://github.com/suhao1314/material-distillation)，再按这里的证据分级决定收不收。
+- 外部材料要补进本 Skill，先走[想法蒸馏](https://github.com/suhao1314/idea-distillation)，再按这里的证据分级决定收不收。
 
 ## 交付和验收
 
